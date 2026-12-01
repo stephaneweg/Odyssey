@@ -127,7 +127,15 @@ Leçon que l'échec des personnages doit illustrer : les consignes d'un modèle 
 
 ## 8. Style et voix ⟡
 
-- Prose précise, sobre, rythmée. Phrases courtes dans l'urgence, plus amples dans l'intime.
+**Registre retenu par l'auteur : la veine de *La Croisée des mondes* et de *L'Alchimiste*** (références de ton seulement : aucun élément, nom ou objet de ces œuvres n'est repris). Concrètement :
+- **un narrateur conteur**, chaleureux, qui sait plus que ses personnages et guide le lecteur (« On dit que… », « Elle ne savait pas encore… ») ;
+- **émerveillement et clarté** : phrases simples, images fortes, peu de jargon ; la technique est dite par métaphores et par gestes ;
+- **portée de fable** : maximes brèves, motifs symboliques récurrents (le vent, le socle, la terre sèche, la lumière), signes que les personnages apprennent à lire ;
+- **enjeux moraux nets** vus à hauteur d'une jeune héroïne, sans naïveté : la merveille est réelle, et c'est ce qui rend la chute cruelle ;
+- les **documents trouvés** et les **interludes de SOCLE** gardent, eux, un registre sec et administratif : le contraste avec le conte fait l'ironie.
+
+Principes généraux :
+- Prose précise, rythmée. Phrases courtes dans l'urgence, plus amples dans l'intime.
 - **Noor** : concrète, sensorielle, curieuse. **Margaux** : analytique, rhétorique, auto-justifiante. **Tomás** : technique, laconique, ruminatif. **Ayo** : sèche, ironique, précise.
 - **Documents trouvés** : mise en forme sobre ; ironie dramatique par ce que les destinataires ne lisent pas.
 - **Interludes de SOCLE** : notes brutes, sans pathos, avec des « confiance : 0,91 » et des « variable humaine : non pondérée ».
