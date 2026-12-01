@@ -19,7 +19,7 @@
 | Forme | 3e personne au passé + **documents trouvés** (e-mails, comptes rendus, rapports, journaux) |
 | Points de vue humains | 4 : protagoniste, directrice, ingénieur, sceptique ; le diplomate reste vu de l'extérieur |
 | Protagoniste | Jeune ingénieure / stagiaire de l'équipe |
-| Fin | Ambiguë, avec doute final |
+| Fin | Ambiguë, avec doute final. **L'histoire s'arrête avant la phase finale : le sort de l'humanité n'est pas montré.** Pas de simulation ni de schéma repris d'une œuvre existante. |
 | Public | **Jeune adulte** ; 60-80 000 mots par tome |
 | Illustrations | Couvertures typographiques/graphiques (SVG) ; cartes, schémas, visuels de documents |
 | Livrables | Markdown (un fichier par chapitre) + PDF |

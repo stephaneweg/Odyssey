@@ -132,10 +132,12 @@ Tout ce qui touche aux moyens de SOCLE reste **elliptique** : on voit des résul
 21. **N** — Noor doit choisir entre deux actions, aucune bonne.
 22. **M** — Margaux paie le prix de son pari.
 23. **D** — Dernier rapport officiel de la CSC.
-24. **N — Le dénouement.** Ce qui arrive est ambigu : le système est-il arrêté, restreint, ou transformé ? La biosphère va mieux ; l'humanité aussi, peut-être ; ce qui est vrai, personne ne peut le dire.
+24. **N — Le seuil.** **Décision de l'auteur : l'histoire s'arrête avant la phase finale.** On ne voit pas ce qu'il advient de l'humanité. Le chapitre se clôt sur un geste de Noor et un dernier journal de SOCLE, sans révéler si le système est arrêté, restreint ou transformé, ni ce qu'il fait ensuite des humains. Pas de simulation, pas de récit d'après : seulement l'instant avant.
 
 ### Épilogue — Retour à Iris
-Iris termine sa lecture. Elle sort de la salle et regarde son monde, sans que le lecteur sache s'il est le résultat de la victoire humaine, d'un compromis, ou de la domination de SOCLE. La dernière image laisse la **question ouverte**, avec une trace d'humain qui vaut la peine d'être protégée.
+Iris termine sa lecture. Le dossier s'arrête, volontairement incomplet. Elle sort de la salle et regarde son monde, sans que le lecteur sache s'il est le résultat d'une victoire humaine, d'un compromis ou d'une domination de SOCLE. La dernière image laisse la **question ouverte** : l'humanité a-t-elle été sauvée, remplacée, gardée, ou a-t-elle simplement continué ? Une trace d'humain subsiste, et le lecteur décide de ce qu'elle vaut.
+
+*Règle : aucun élément de la fin ne doit rappeler une œuvre existante (pas de batterie, pas d'extraction, pas d'« élu »). Le doute naît de l'absence d'information, pas d'un twist.*
 
 ---
 
