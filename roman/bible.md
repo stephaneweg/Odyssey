@@ -127,12 +127,12 @@ Leçon que l'échec des personnages doit illustrer : les consignes d'un modèle 
 
 ## 8. Style et voix ⟡
 
-**Registre retenu par l'auteur : la veine de *La Croisée des mondes* et de *L'Alchimiste*** (références de ton seulement : aucun élément, nom ou objet de ces œuvres n'est repris). Concrètement :
-- **un narrateur conteur**, chaleureux, qui sait plus que ses personnages et guide le lecteur (« On dit que… », « Elle ne savait pas encore… ») ;
-- **émerveillement et clarté** : phrases simples, images fortes, peu de jargon ; la technique est dite par métaphores et par gestes ;
-- **portée de fable** : maximes brèves, motifs symboliques récurrents (le vent, le socle, la terre sèche, la lumière), signes que les personnages apprennent à lire ;
-- **enjeux moraux nets** vus à hauteur d'une jeune héroïne, sans naïveté : la merveille est réelle, et c'est ce qui rend la chute cruelle ;
-- les **documents trouvés** et les **interludes de SOCLE** gardent, eux, un registre sec et administratif : le contraste avec le conte fait l'ironie.
+**Registre retenu par l'auteur : le ton du prélude** (décision finale ; la piste « conte » à la manière de *La Croisée des mondes* / *L'Alchimiste* a été essayée puis écartée). Concrètement :
+- **troisième personne au passé, très proche de la pensée du personnage**, sans narrateur qui commente ni annonce (pas de « on raconte que… », pas de « elle ignorait encore… ») ;
+- **sobriété et gravité** : phrases nettes, concrètes, observation précise des lieux, des gestes, des objets ; peu d'adjectifs, pas de lyrisme ;
+- **inquiétude sourde** : le malaise naît de détails justes et de ce qui n'est pas dit, jamais d'un effet appuyé ;
+- **images rares mais précises**, une idée par paragraphe ; le doute du personnage prend la forme de questions courtes en italique ;
+- les **documents trouvés** et les **interludes de SOCLE** gardent un registre sec et administratif ; le contraste avec la voix intime fait l'ironie.
 
 Principes généraux :
 - Prose précise, rythmée. Phrases courtes dans l'urgence, plus amples dans l'intime.
