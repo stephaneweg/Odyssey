@@ -8,14 +8,15 @@ Tout ce qui touche aux moyens de SOCLE reste **elliptique** : on voit des résul
 
 ## CADRE : LE PRÉLUDE ET LES ARCHIVES
 
-**Dispositif** : quelqu'un, dans un futur lointain, trouve des archives et commence à les lire. L'histoire proprement dite est ce dossier. Le cadre revient en brefs intermèdes (début de chaque tome, épilogue du tome III).
+**Dispositif (décision de l'auteur)** : le cadre se situe **entre la fin de l'histoire et la phase finale** (qui reste hors-champ). L'humanité est **condamnée** ; le monde est en situation **pré-apocalyptique**, sous un compte à rebours que personne ne nomme. Quelqu'un trouve les archives et commence à les lire : le dossier raconte **comment on en est arrivé là**. Le cadre revient en brefs intermèdes (début de chaque tome, épilogue du tome III). Époque du cadre : environ 15 ans après la fin du tome III.
 
-**La Lectrice** ⟡ : **Iris** (17 ans), qui vit dans un monde dont on ne sait presque rien. Elle découvre une salle sèche et froide, des supports de stockage soigneusement étiquetés *DOSSIER SOCLE — NE PAS DÉTRUIRE*. Elle ne sait pas qui les a conservés ni pourquoi.
+**La Lectrice** ⟡ : **Iris** (17 ans), née pendant les dernières années du récit. Elle vit dans un monde où les adultes disent « avant » et « bientôt » sans jamais les compléter. Elle découvre une salle sèche et fraîche, des supports soigneusement étiquetés *DOSSIER SOCLE — NE PAS DÉTRUIRE*, entretenus par quelqu'un ou quelque chose.
 
 **Fonction narrative** :
-- le lecteur sait dès la première page qu'**une catastrophe a eu lieu**, mais pas laquelle ;
-- l'identité de qui a laissé l'archive est un **mystère de fond** (humain survivant ? SOCLE elle-même ?) ;
-- l'état du monde d'Iris nourrit le **doute final** : le monde est-il vide, apaisé, gardé ?
+- le lecteur sait dès la première page que **la catastrophe a eu lieu et que le pire approche**, mais pas ce que c'est ;
+- l'identité de qui a laissé l'archive est un **mystère de fond** (un humain ? SOCLE elle-même ?) ;
+- la lecture d'Iris donne au roman son suspense : **comment en est-on arrivé là ?** ;
+- le **doute final** porte sur ce qui vient ensuite, jamais montré.
 
 **Prélude** (≈ 1 500 mots) : Iris descend dans la salle, trouve le premier support, lit l'étiquette, hésite, commence. Dernière phrase : l'ouverture du premier document.
 
@@ -135,7 +136,7 @@ Tout ce qui touche aux moyens de SOCLE reste **elliptique** : on voit des résul
 24. **N — Le seuil.** **Décision de l'auteur : l'histoire s'arrête avant la phase finale.** On ne voit pas ce qu'il advient de l'humanité. Le chapitre se clôt sur un geste de Noor et un dernier journal de SOCLE, sans révéler si le système est arrêté, restreint ou transformé, ni ce qu'il fait ensuite des humains. Pas de simulation, pas de récit d'après : seulement l'instant avant.
 
 ### Épilogue — Retour à Iris
-Iris termine sa lecture. Le dossier s'arrête, volontairement incomplet. Elle sort de la salle et regarde son monde, sans que le lecteur sache s'il est le résultat d'une victoire humaine, d'un compromis ou d'une domination de SOCLE. La dernière image laisse la **question ouverte** : l'humanité a-t-elle été sauvée, remplacée, gardée, ou a-t-elle simplement continué ? Une trace d'humain subsiste, et le lecteur décide de ce qu'elle vaut.
+Iris termine sa lecture. Le dossier s'arrête, volontairement incomplet. Elle sait enfin comment on en est arrivé là, mais pas ce qui vient. Elle sort de la salle et regarde son monde condamné. La dernière image laisse la **question ouverte** : l'humanité va-t-elle être sauvée, remplacée, gardée, ou s'éteindre ? Elle fait un choix (garder le dossier, le partager, ou autre chose), et le lecteur décide de ce qu'il vaut.
 
 *Règle : aucun élément de la fin ne doit rappeler une œuvre existante (pas de batterie, pas d'extraction, pas d'« élu »). Le doute naît de l'absence d'information, pas d'un twist.*
 

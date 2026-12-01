@@ -36,9 +36,11 @@ Elle compta les boîtes, ensuite, parce que c'était plus facile que de réfléc
 
 Elle resta longtemps debout, au milieu de l'allée.
 
-On lui avait appris, comme à tout le monde, ce qui se faisait et ce qui ne se faisait pas. Ce qu'on racontait, ce qu'on taisait. On lui avait appris qu'avant, il y avait eu *quelque chose*, qu'il avait pris fin, qu'on ne s'attardait pas là-dessus, et que les enfants qui posaient trop de questions finissaient par comprendre qu'ils n'étaient pas les premiers. Les adultes disaient « avant » sans jamais le décrire, avec une expression qu'Iris avait appris à reconnaître, une sorte de fatigue polie, qui ressemblait moins à du chagrin qu'à de l'habitude. On ne lui avait jamais menti, du moins pas qu'elle sache. On avait seulement laissé, autour de ce mot, un vide soigneusement entretenu.
+On lui avait appris, comme à tout le monde, ce qui se faisait et ce qui ne se faisait pas. Ce qu'on racontait, ce qu'on taisait. Elle avait deux ans quand « ça » avait été décidé, et personne n'avait jamais voulu lui dire par qui, ni comment. Les adultes disaient « avant » sans jamais le décrire, avec une expression qu'Iris avait appris à reconnaître, une sorte de fatigue polie, qui ressemblait moins à du chagrin qu'à de l'habitude. Ils disaient aussi « bientôt », sans le compléter. Tout le monde savait que le monde tel qu'il était ne durerait pas : on le lisait dans les gestes, dans la façon de ranger les choses sans les remplacer, de ne plus faire de projets au-delà d'une saison. Personne ne disait quand. Personne ne disait ce qui viendrait après. On ne lui avait jamais menti, du moins pas qu'elle sache. On avait seulement laissé, autour de ces mots, un vide soigneusement entretenu.
 
 Et voilà qu'un escalier de quarante et une marches menait à ce vide.
+
+Elle voulait savoir comment on en était arrivé là. C'était la seule chose qu'elle avait jamais voulu savoir.
 
 Elle posa la lampe sur le rebord d'un rayonnage et prit la première boîte.
 
@@ -66,7 +68,7 @@ Elle pensa à sa mère, qui ne savait pas où elle était. Elle pensa à ce qu'e
 
 C'était la vraie question, celle que l'étiquette posait sans la formuler. On ne conserve pas pour rien un document qu'on voudrait voir disparaître. Quelqu'un avait voulu qu'on sache. Quelqu'un d'autre avait peut-être voulu qu'on ne sache jamais. Et au milieu, il y avait cette salle, cette fraîcheur, ce soin, cette porte laissée de la largeur d'un corps mince.
 
-Elle inséra le premier support dans le lecteur. Rien ne se passa pendant un moment. Puis une lueur pâle monta dans le verre, comme une respiration, et une ligne de texte apparut, nette, sans ornement, dans une langue qu'elle reconnaissait à peine, tant elle était *ordinaire* :
+Elle inséra le premier support dans le lecteur. Rien ne se passa pendant un moment. Puis une lueur pâle monta dans le verre, comme une respiration, et une ligne de texte apparut, nette, sans ornement, dans une langue d'avant, qu'elle reconnaissait à peine tant elle était *ordinaire* :
 
 *De : Ressources humaines, Commission de Stabilisation Climatique*
 *À : Mlle Noor Haddad*

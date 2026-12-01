@@ -20,6 +20,7 @@
 | Points de vue humains | 4 : protagoniste, directrice, ingénieur, sceptique ; le diplomate reste vu de l'extérieur |
 | Protagoniste | Jeune ingénieure / stagiaire de l'équipe |
 | Fin | Ambiguë, avec doute final. **L'histoire s'arrête avant la phase finale : le sort de l'humanité n'est pas montré.** Pas de simulation ni de schéma repris d'une œuvre existante. |
+| Cadre (prélude) | Situé **entre la fin de l'histoire et la phase finale** : l'humanité est condamnée, monde pré-apocalyptique. Une lectrice (Iris, 17 ans) découvre le dossier qui explique comment on en est arrivé là. |
 | Public | **Jeune adulte** ; 60-80 000 mots par tome |
 | Illustrations | Couvertures typographiques/graphiques (SVG) ; cartes, schémas, visuels de documents |
 | Livrables | Markdown (un fichier par chapitre) + PDF |
