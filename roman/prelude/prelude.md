@@ -12,9 +12,9 @@ L'escalier comptait quarante et une marches. Elle les avait comptées, parce que
 
 En bas, l'air changeait.
 
-Il était sec. Pas d'une sécheresse de poussière, mais d'une sécheresse entretenue, régulière, un peu minérale, comme celle d'un endroit où quelque chose veille sur l'humidité. Il y faisait frais sans être froid. Aucune odeur de moisi, aucune de rouille. Le temps, ici, ne s'était pas accumulé. On l'avait tenu à distance.
+Il était sec, d'une sécheresse entretenue, régulière, un peu minérale, comme celle d'un endroit où quelque chose veille sur l'humidité. Il y faisait frais sans être froid. Aucune odeur de moisi, aucune de rouille. Le temps, ici, ne s'était pas accumulé. On l'avait tenu à distance.
 
-La lampe dessina une salle longue, basse de plafond, plus large qu'elle ne l'avait imaginé. Des rayonnages en métal gris couraient du seuil jusqu'au fond, en rangs serrés, sur toute la longueur. Ils étaient pleins. Pas de désordre, pas de pile hâtive : des boîtes plates, de la même taille, alignées avec un soin presque tendre, chacune portant une étiquette collée sur la tranche.
+La lampe dessina une salle longue, basse de plafond, plus large qu'elle ne l'avait imaginé. Des rayonnages en métal gris couraient du seuil jusqu'au fond, en rangs serrés, sur toute la longueur. Ils étaient pleins de boîtes plates, de la même taille, alignées avec un soin presque tendre, chacune portant une étiquette collée sur la tranche.
 
 Iris s'approcha de la première.
 
@@ -50,9 +50,9 @@ Sur le premier, on avait écrit :
 
 « Pièce 1. Commencer ici. »
 
-Elle l'effleura du pouce. Il était tiède. Pas de sa chaleur à elle : d'une chaleur propre, légère, régulière, qui lui rappela ce qu'on ressent quand on pose la main sur un animal endormi.
+Elle l'effleura du pouce. Il était tiède, d'une chaleur propre, légère, régulière, qui lui rappela ce qu'on ressent quand on pose la main sur un animal endormi.
 
-Elle comprit alors que la salle n'était pas seulement conservée. Elle était *tenue*. Quelqu'un, ou quelque chose, continuait de s'en occuper. L'air sec, la fraîcheur, la porte entrebâillée.
+Elle comprit alors que la salle était *tenue*. Quelqu'un, ou quelque chose, continuait de s'en occuper. L'air sec, la fraîcheur, la porte entrebâillée.
 
 *On m'attendait,* pensa-t-elle. Et aussitôt, avec une violence qui la surprit : *Non. On attendait quelqu'un. N'importe qui.*
 

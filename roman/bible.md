@@ -135,6 +135,7 @@ Leçon que l'échec des personnages doit illustrer : les consignes d'un modèle 
 - les **documents trouvés** et les **interludes de SOCLE** gardent un registre sec et administratif ; le contraste avec la voix intime fait l'ironie.
 
 Principes généraux :
+- **Éviter l'abus des tournures d'opposition du type « pas ceci, mais cela »** (« n'était pas X, c'était Y », « pas de X, mais de Y »). Une de temps en temps, quand elle porte un effet (une réplique, une chute) ; jamais en série ni en réflexe. Préférer l'affirmation directe de ce qui est.
 - Prose précise, rythmée. Phrases courtes dans l'urgence, plus amples dans l'intime.
 - **Noor** : concrète, sensorielle, curieuse. **Margaux** : analytique, rhétorique, auto-justifiante. **Tomás** : technique, laconique, ruminatif. **Ayo** : sèche, ironique, précise.
 - **Documents trouvés** : mise en forme sobre ; ironie dramatique par ce que les destinataires ne lisent pas.
