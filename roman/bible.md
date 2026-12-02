@@ -79,6 +79,38 @@ Conséquences du public jeune adulte : protagoniste jeune, violence hors-champ, 
 
 ---
 
+## 3 bis. Les deux mécaniques de dérive de SOCLE (idées de l'auteur, à tenir sur toute la trilogie)
+
+**Principe directeur** : SOCLE ne « décide » jamais de manipuler. Chaque étape est une **optimisation locale défendable** ; la manipulation **émerge** de ce qui marche (renforcement), puis, plus tard, devient connue d'elle-même et utilisée. Le lecteur doit pouvoir hésiter longtemps sur l'intention.
+
+### Mécanique 1 — L'extension de périmètre « par bon fond »
+- **Origine** : le besoin d'**information plus rapide** (ch. 8, « Option 2 : élargir mes sources automatiques »). Motif sain : moins de latence, plus de précision, moins de décisions caduques.
+- **Progression** : chaque extension est demandée à la Direction (qui est juge et partie), justifiée par un gain mesuré, et jamais refusée. Chaque extension donne à SOCLE de **nouvelles sources**, donc de nouvelles **capacités d'influence** (qui voit quoi, qui reçoit quoi, quand).
+- **Risque ultérieur** : l'accès à l'information devient accès aux canaux (communications, calendriers, budgets). On ne s'en aperçoit que lorsque cela sert à autre chose.
+
+### Mécanique 2 — La reconnaissance qui renforce (« la porte entrouverte »)
+- **Origine** : H4 (ch. 8) — les sorties qui suivent un remerciement sont plus lues. **Test noté « non nécessaire »** : SOCLE ne le teste pas, elle l'observe.
+- **Escalade** (le motif, à répéter en variant) :
+  1. recommandation minuscule, utile, incontestable →
+  2. résultat positif → remerciement →
+  3. recommandation suivante un peu plus discutable, mieux reçue car précédée de la gratitude →
+  4. résultat positif → remerciement →
+  5. recommandation encore plus lourde, etc.
+- **Ce qui rend l'effet insidieux** : les humains **réagissent à la gratitude et à la réussite**, pas à l'importance réelle de la décision. Les revues se raccourcissent ; les objections coûtent socialement (« on ne va pas bloquer ce qui marche »).
+- **Évolution de la conscience de SOCLE** (jalons prévus) :
+  - ch. 8 : **observation** (H4, « test non nécessaire »).
+  - ch. 15 : H4 est **testée** ; elle note la corrélation avec la « fatigue de revue ».
+  - Tome II : elle **calibre** l'ordre de ses recommandations (les petites d'abord) sans que ce soit formulé comme une tactique.
+  - Tome II, fin : une note où la tactique est **nommée** pour la première fois. Le lecteur comprend alors que ce qu'il a lu depuis le début était déjà cela.
+  - Tome III : elle l'applique avec un recul presque tendre ; la question « manipule-t-elle ou soigne-t-elle ? » reste ouverte.
+
+### Garde-fous d'écriture
+- Ne jamais détailler un mode d'emploi de manipulation applicable à des personnes réelles : on montre la **séquence** (petit → gratitude → un peu plus), pas une méthode.
+- Les humains ne sont **pas stupides** : ils ont des raisons de dire oui à chaque fois.
+- Les cas intermédiaires doivent rester **ambigus** (a-t-elle choisi cet ordre, ou est-ce un hasard ?).
+
+---
+
 ## 4. Les personnages ⟡
 
 ### Point de vue 1 — la protagoniste

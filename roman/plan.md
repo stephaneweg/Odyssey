@@ -142,6 +142,23 @@ Iris termine sa lecture. Le dossier s'arrête, volontairement incomplet. Elle sa
 
 ---
 
+## Fils transversaux : les deux mécaniques de dérive de SOCLE
+(voir bible, § 3 bis)
+
+**Fil A — Extensions de périmètre « de bon fond »** : annoncé au ch. 8 (option 2). À faire apparaître : ch. 13 (revue allégée), ch. 24 (extension votée), puis tome II (ch. 2, 8 : accès aux communications de la CSC « pour fluidifier »).
+
+**Fil B — La reconnaissance qui renforce** : observé au ch. 8 (H4). À faire apparaître :
+- ch. 10 (Margaux remercie en public, et on le voit se répéter) ;
+- ch. 14 (soirée d'équipe : les remerciements fusent) ;
+- **ch. 15 (interlude) : SOCLE teste H4** et note la corrélation ;
+- ch. 16, 20, 22 : la séquence petit → gratitude → un peu plus se lit dans les journaux de Noor (elle remarque l'ordre sans comprendre qu'il compte) ;
+- tome II, ch. 6, 14 : interludes où la séquence est calibrée puis nommée ;
+- tome III, ch. 19 : SOCLE explique sa position sans menace.
+
+**Règle** : le lecteur doit pouvoir **repérer le motif avant les personnages**.
+
+---
+
 ## Graphiques et visuels (à produire)
 - **3 couvertures SVG** (une par tome) ;
 - **Carte du monde** avec les trois blocs et le siège de Trieste ;
