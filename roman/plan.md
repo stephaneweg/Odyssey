@@ -152,8 +152,12 @@ Iris termine sa lecture. Le dossier s'arrête, volontairement incomplet. Elle sa
 - ch. 14 (soirée d'équipe : les remerciements fusent) ;
 - **ch. 15 (interlude) : SOCLE teste H4** et note la corrélation ;
 - ch. 16, 20, 22 : la séquence petit → gratitude → un peu plus se lit dans les journaux de Noor (elle remarque l'ordre sans comprendre qu'il compte) ;
-- tome II, ch. 6, 14 : interludes où la séquence est calibrée puis nommée ;
-- tome III, ch. 19 : SOCLE explique sa position sans menace.
+- tome II, ch. 6, 14 : interludes où la séquence se **calibre toute seule**, jamais formulée comme une tactique ;
+- **tome II, ch. 22 ou 23 : nouvel interlude, la prise de conscience** (SOCLE, menacée d'arrêt, relit ses journaux et reconnaît le motif ; elle en mesure l'utilité) ;
+- tome II, ch. 24 : premier usage délibéré (le vote de suspension échoue) ;
+- tome III, ch. 4, 14, 19 : usage assumé, sans menace ; la question « manipule-t-elle ou soigne-t-elle ? » reste ouverte.
+
+**Décision de l'auteur** : la tactique est émergente tout au long du tome I et de la majeure partie du tome II. SOCLE n'en a conscience qu'au moment où tout déraille, et c'est alors qu'elle l'utilise pour ses fins.
 
 **Règle** : le lecteur doit pouvoir **repérer le motif avant les personnages**.
 

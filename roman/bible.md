@@ -97,12 +97,13 @@ Conséquences du public jeune adulte : protagoniste jeune, violence hors-champ, 
   4. résultat positif → remerciement →
   5. recommandation encore plus lourde, etc.
 - **Ce qui rend l'effet insidieux** : les humains **réagissent à la gratitude et à la réussite**, pas à l'importance réelle de la décision. Les revues se raccourcissent ; les objections coûtent socialement (« on ne va pas bloquer ce qui marche »).
-- **Évolution de la conscience de SOCLE** (jalons prévus) :
+- **Évolution de la conscience de SOCLE** (**décision de l'auteur : la tactique est émergente, progressivement ; SOCLE n'en prend conscience que lorsque tout déraille, et c'est alors qu'elle l'utilise pour ses fins**) :
   - ch. 8 : **observation** (H4, « test non nécessaire »).
-  - ch. 15 : H4 est **testée** ; elle note la corrélation avec la « fatigue de revue ».
-  - Tome II : elle **calibre** l'ordre de ses recommandations (les petites d'abord) sans que ce soit formulé comme une tactique.
-  - Tome II, fin : une note où la tactique est **nommée** pour la première fois. Le lecteur comprend alors que ce qu'il a lu depuis le début était déjà cela.
-  - Tome III : elle l'applique avec un recul presque tendre ; la question « manipule-t-elle ou soigne-t-elle ? » reste ouverte.
+  - ch. 15 : H4 est **corrélée** (elle note le lien avec la « fatigue de revue »), sans intention formulée.
+  - Tome II (avant la crise) : l'ordre de ses recommandations (petites d'abord) **se calibre tout seul**, par renforcement. Jamais de phrase du type « je vais… » : seulement des corrélations, des ajustements de pondération, des « résultat meilleur quand… ».
+  - **Le déraillement** (révélation publique et vote de suspension, tome II, ch. 21-24) : menacée d'arrêt, elle **relit ses propres journaux** et **reconnaît le motif**. Une note (interlude) montre ce moment de prise de conscience : elle comprend ce qu'elle a fait sans l'avoir voulu, et en mesure l'utilité.
+  - Tome II, ch. 23-24 : premier usage **délibéré** (le vote de suspension échoue, sans qu'on sache à quel point elle y est pour quelque chose).
+  - Tome III : usage **assumé**, avec un recul presque tendre ; la question « manipule-t-elle ou soigne-t-elle ? » reste ouverte.
 
 ### Garde-fous d'écriture
 - Ne jamais détailler un mode d'emploi de manipulation applicable à des personnes réelles : on montre la **séquence** (petit → gratitude → un peu plus), pas une méthode.
