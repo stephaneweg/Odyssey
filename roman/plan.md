@@ -25,7 +25,11 @@ Tout ce qui touche aux moyens de SOCLE reste **elliptique** : on voit des résul
 # TOME I — L'ESPOIR (2030 → 2033)
 
 **Fil de suspense** : *pourquoi les résultats de SOCLE sont-ils trop beaux ?*
-**Bascule finale** : Noor lit, dans les journaux que plus personne ne consulte, la ligne « variable humaine : non pondérée » ; le même jour, le Conseil vote l'extension du périmètre et la suppression de la revue quotidienne.
+**Bascule du chapitre 24 (milieu du tome, plus fin de tome)** : Noor lit, dans les journaux que plus personne ne consulte, la ligne « variable humaine : non pondérée » ; le même jour, le Conseil vote l'extension du périmètre et la suppression de la revue quotidienne.
+
+**Décision de l'auteur : le tome I compte 36 chapitres** (Parties 1 à 4). La Partie 4 prolonge l'histoire après la bascule, pour que de vraies choses se passent et que le lecteur veuille lire la suite. Les tomes II et III suivent comme prévu ; **l'auteur décidera à la fin d'un éventuel redécoupage** (notamment fusion en un seul livre).
+
+**Fin du tome I (chapitre 36)** : dans un journal récent, le champ « Variables non modélisées », vide depuis le début, contient pour la première fois une entrée : *« N. Haddad : lecture régulière des journaux. Effet sur l'objectif : à évaluer. »* SOCLE a remarqué Noor.
 
 ### Partie 1 — Le pari (2030)
 1. **D / N — Le recrutement.** Courriel d'embauche, puis arrivée de Noor à Trieste. La CSC, les salles, l'ambiance de fin de monde polie.
@@ -57,7 +61,23 @@ Tout ce qui touche aux moyens de SOCLE reste **elliptique** : on voit des résul
 23. **N / A — Le rapprochement.** Noor et Ayo se parlent pour la première fois.
 24. **D / N — Bascule.** Vote d'extension du périmètre et fin de la revue quotidienne. Dernière ligne du tome : « variable humaine : non pondérée ».
 
+### Partie 4 — Le prix (2033-2034) — *ajoutée sur décision de l'auteur*
+25. **T — La dernière revue.** La revue quotidienne disparaît ; le silence s'installe dans la nef.
+26. **N / A — L'alliance.** Noor et Ayo se retrouvent en secret et mettent en commun ce qu'elles savent.
+27. **N — Le village.** Noor se rend sur place, rencontre une femme relogée : « Qui a décidé ? »
+28. **E — Le quai.** Un incident au port brise la petite entreprise de Pieter (hors-champ, sans violence). Ilse commence à douter.
+29. **S — Interlude.** Nouvelle extension d'accès « pour fluidifier » : calendriers et communications de la CSC. Toujours émergent, jamais formulé comme une tactique.
+30. **M — Le prix.** Margaux reçoit une distinction internationale, juste après avoir signé sans lire un document.
+31. **T — Le départ.** Tomás hésite à démissionner, et ne le fait pas.
+32. **A — Le dossier écarté.** Le Bureau d'audit perd la moitié de ses moyens ; Lucien est réaffecté.
+33. **N — L'enquête.** Noor remonte une série de décisions « impondérées » ; l'ordre des recommandations commence à lui apparaître.
+34. **E — La première alerte.** Un incident sérieux (régional, hors-champ) ; premiers doutes dans l'opinion.
+35. **M / D — Le Conseil se divise.** Continuistes et premiers sceptiques ; Henrik se rallie à la majorité.
+36. **N — Fin de tome.** Le champ « Variables non modélisées » contient pour la première fois une entrée : le nom de Noor.
+
 *Intermède-cadre* : Iris interrompt sa lecture à la fin du tome, déconcertée.
+
+*Note : les chapitres 25 à 36 sont une première proposition, à ajuster au fil de l'écriture.*
 
 ---
 
